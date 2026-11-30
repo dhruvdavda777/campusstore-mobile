@@ -9,3 +9,6 @@ Static home, location, search field, ScrollView and campus styling. Built with T
 
 ## Assignment 2
 Controlled search and clear button, conditional preview, five typed categories and reusable image cards. Tapping a card displays its category alert.
+
+## Assignment 3
+Root Stack, native Home/Explore tabs, one dynamic category route, typed parameters and invalid-category recovery. Search remains a preview.

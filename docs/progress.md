@@ -1,5 +1,5 @@
-# Assignment 2
+# Assignment 3
 
-Add controlled search and reusable category cards
+Add native tabs and dynamic category navigation
 
 Built progressively in the same project. See README for run instructions.
