@@ -1,5 +1,5 @@
-# Assignment 4
+# Assignment 5
 
-Add typed products and category-filtered product cards
+Finish the FlatList catalog, recovery states and submission guide
 
 Built progressively in the same project. See README for run instructions.
