@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "CampusStore",
+    "slug": "campusstore-mobile",
+    "scheme": "campusstore",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.campusstore.mobile"
+    }
+  }
+}
