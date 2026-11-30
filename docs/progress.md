@@ -1,5 +1,5 @@
-# Assignment 3
+# Assignment 4
 
-Add native tabs and dynamic category navigation
+Add typed products and category-filtered product cards
 
 Built progressively in the same project. See README for run instructions.

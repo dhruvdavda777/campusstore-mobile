@@ -12,3 +12,6 @@ Controlled search and clear button, conditional preview, five typed categories a
 
 ## Assignment 3
 Root Stack, native Home/Explore tabs, one dynamic category route, typed parameters and invalid-category recovery. Search remains a preview.
+
+## Assignment 4
+Eight typed products across four stocked categories, numeric rupee prices, reusable product cards, ScrollView + map, category filtering and product-specific ADD alerts.
