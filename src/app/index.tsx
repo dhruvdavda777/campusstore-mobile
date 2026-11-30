@@ -1,13 +1,19 @@
-import { ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { useState } from 'react';
+import CategoryCard from '@/components/CategoryCard';
+import { categories } from '@/data/categories';
+import { Alert, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { colors } from '@/constants/theme';
 export default function HomeScreen() {
+  const [searchQuery, setSearchQuery] = useState('');
   return <SafeAreaView style={styles.screen} edges={['top', 'left', 'right']}><ScrollView contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
     <View style={styles.topRow}><View><Text style={styles.brand}>CampusStore<Text style={styles.dot}>.</Text></Text><Text style={styles.location}>NORTH CAMPUS / STUDENT COMMONS</Text></View><View style={styles.badge}><Text style={styles.badgeText}>CS</Text></View></View>
     <View style={styles.hero}><Text style={styles.eyebrow}>THE EVERYDAY CAMPUS EDIT</Text><Text style={styles.heroTitle}>Small essentials.{'\n'}Big campus energy.</Text><Text style={styles.heroCopy}>Ready for your next class, late-night study session, and everything in between.</Text><View style={styles.heroFooter}><Text style={styles.heroTag}>Picked for student life</Text><Text style={styles.heroMark}>✳</Text></View></View>
-    <View style={styles.searchRow}><TextInput style={styles.search} placeholder="Search your campus essentials" placeholderTextColor={colors.muted} accessibilityLabel="Search campus essentials" /></View>
+    <View style={styles.searchRow}><TextInput value={searchQuery} onChangeText={setSearchQuery} style={styles.search} placeholder="Search your campus essentials" placeholderTextColor={colors.muted} accessibilityLabel="Search campus essentials" />{searchQuery.length > 0 && <Pressable accessibilityRole="button" accessibilityLabel="Clear search" onPress={() => setSearchQuery('')} style={styles.clear}><Text style={styles.clearText}>Clear</Text></Pressable>}</View>
+    {searchQuery.trim().length > 0 && <Text style={styles.preview}>Searching for: {searchQuery.trim()}</Text>}
     <View style={styles.sectionHeading}><Text style={styles.sectionTitle}>Shop by Category</Text><Text style={styles.sectionLabel}>THE ESSENTIALS</Text></View><Text style={styles.intro}>A little something for every part of your day.</Text>
     
+    <View style={styles.grid}>{categories.map(category => <CategoryCard key={category.id} category={category} onPress={selected => Alert.alert(selected.name, 'Your campus essentials are coming soon.')} />)}</View>
     <View style={styles.note}><Text style={styles.noteTitle}>Good days start with the little things.</Text><Text style={styles.noteCopy}>Your campus companion, from the first lecture to the last page.</Text></View>
     <Text style={styles.footer}>MADE FOR CAMPUS. MADE FOR YOU.</Text>
   </ScrollView></SafeAreaView>;

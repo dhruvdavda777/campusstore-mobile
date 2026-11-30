@@ -1,5 +1,5 @@
-# Assignment 1
+# Assignment 2
 
-Build the static CampusStore home shell
+Add controlled search and reusable category cards
 
 Built progressively in the same project. See README for run instructions.

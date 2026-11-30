@@ -6,3 +6,6 @@ Node 22.13+ recommended. `npm install`, then `npm start`. Open with a compatible
 
 ## Assignment 1
 Static home, location, search field, ScrollView and campus styling. Built with TypeScript, React Native and Expo Router.
+
+## Assignment 2
+Controlled search and clear button, conditional preview, five typed categories and reusable image cards. Tapping a card displays its category alert.
